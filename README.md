@@ -19,7 +19,7 @@ I build LLM agent systems end to end — multi-agent workflows, semantic search,
 
 - 📊 **160,000+ job postings** from five sources since July 2026 (four Finnish job boards and Sweden's national employment API); **8,900+** analysed against a CV
 - ⚖️ An LLM judges fit, and **deterministic eligibility rules cap the score** (seniority, required degree, fluent Finnish), so persuasive posting text cannot override hard requirements
-- 🤖 Built with a **team of 8 AI agents** in builder, reviewer, verifier and coordinator roles under a written loop engineering process: **5,200+ commits and 1,600+ merged pull requests** since August 2026
+- 🤖 Built with a **team of 8 AI agents** in builder, reviewer, verifier and coordinator roles under a written loop engineering process: **5,100+ commits and 1,500+ merged pull requests** since August 2026
 - ✅ Every code change passes automated tests and a **Jenkins + SonarQube** quality gate; multi-user, deployed with Docker and PostgreSQL
 - 🎤 **October 2026:** selected as the only student to present JobsResearch to Metropolia's President and CEO in the leadership session
 
@@ -40,7 +40,7 @@ I build LLM agent systems end to end — multi-agent workflows, semantic search,
 
 <table>
 <tr>
-<td width="33%" valign="top">
+<td width="50%" valign="top">
 
 **💻 Programming Languages:**
 
@@ -54,23 +54,44 @@ I build LLM agent systems end to end — multi-agent workflows, semantic search,
 ![CSS3](https://img.shields.io/badge/-CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
 
 </td>
-<td width="33%" valign="top">
+<td width="50%" valign="top">
 
 **⚙️ Frameworks & Libraries:**
 
 ![Spring Boot](https://img.shields.io/badge/-Spring_Boot-6DB33F?style=flat-square&logo=spring-boot&logoColor=white)
 ![Vaadin](https://img.shields.io/badge/-Vaadin-00B4F0?style=flat-square&logo=vaadin&logoColor=white)
-![Flask](https://img.shields.io/badge/-Flask-000000?style=flat-square&logo=flask&logoColor=white)
+![Flask](https://img.shields.io/badge/-Flask-374151?style=flat-square&logo=flask&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/-FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
 ![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
 ![React](https://img.shields.io/badge/-React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Express.js](https://img.shields.io/badge/-Express.js-000000?style=flat-square&logo=express&logoColor=white)
-![Three.js](https://img.shields.io/badge/-Three.js-000000?style=flat-square&logo=three.js&logoColor=white)
+![Express.js](https://img.shields.io/badge/-Express.js-374151?style=flat-square&logo=express&logoColor=white)
+![Three.js](https://img.shields.io/badge/-Three.js-374151?style=flat-square&logo=three.js&logoColor=white)
 ![Puppeteer](https://img.shields.io/badge/-Puppeteer-40B5A4?style=flat-square&logo=puppeteer&logoColor=white)
-![Unity](https://img.shields.io/badge/-Unity-000000?style=flat-square&logo=unity&logoColor=white)
+![Unity](https://img.shields.io/badge/-Unity-374151?style=flat-square&logo=unity&logoColor=white)
 
 </td>
-<td width="33%" valign="top">
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**🤖 AI & LLMs:**
+
+![Multi Agent](https://img.shields.io/badge/-Multi--agent_systems-FF9800?style=flat-square&logo=automatic&logoColor=white)
+![RAG](https://img.shields.io/badge/-RAG_%26_semantic_search-6D28D9?style=flat-square&logoColor=white)
+![Fine-tuning](https://img.shields.io/badge/-LoRA_%2F_QLoRA_fine--tuning-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
+![Hugging Face](https://img.shields.io/badge/-Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
+![LangChain](https://img.shields.io/badge/-LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
+![MCP](https://img.shields.io/badge/-MCP-374151?style=flat-square&logoColor=white)
+![Claude](https://img.shields.io/badge/-Claude_Code-D97756?style=flat-square&logo=anthropic&logoColor=white)
+![Codex](https://img.shields.io/badge/-Codex-374151?style=flat-square&logoColor=white)
+![Gemini](https://img.shields.io/badge/-Gemini_API-8E75B2?style=flat-square&logo=google&logoColor=white)
+![OpenRouter](https://img.shields.io/badge/-OpenRouter-FF6B6B?style=flat-square&logo=router&logoColor=white)
+![Ollama](https://img.shields.io/badge/-Ollama-374151?style=flat-square&logo=ollama&logoColor=white)
+![Open WebUI](https://img.shields.io/badge/-Open_WebUI-374151?style=flat-square&logoColor=white)
+![Local + cloud agents](https://img.shields.io/badge/-Local_%2B_cloud_agents-0F766E?style=flat-square&logoColor=white)
+
+</td>
+<td width="50%" valign="top">
 
 **☁️ Databases & Cloud:**
 
@@ -85,25 +106,7 @@ I build LLM agent systems end to end — multi-agent workflows, semantic search,
 </td>
 </tr>
 <tr>
-<td width="33%" valign="top">
-
-**🤖 AI & LLMs:**
-
-![Multi Agent](https://img.shields.io/badge/-Multi--agent_systems-FF9800?style=flat-square&logo=automatic&logoColor=white)
-![RAG](https://img.shields.io/badge/-RAG_%26_semantic_search-6D28D9?style=flat-square&logoColor=white)
-![Fine-tuning](https://img.shields.io/badge/-LoRA_%2F_QLoRA_fine--tuning-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
-![Hugging Face](https://img.shields.io/badge/-Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
-![MCP](https://img.shields.io/badge/-MCP-111827?style=flat-square&logoColor=white)
-![Claude](https://img.shields.io/badge/-Claude_Code-D97756?style=flat-square&logo=anthropic&logoColor=white)
-![Codex](https://img.shields.io/badge/-Codex-000000?style=flat-square&logo=openai&logoColor=white)
-![Gemini](https://img.shields.io/badge/-Gemini_API-8E75B2?style=flat-square&logo=google&logoColor=white)
-![OpenRouter](https://img.shields.io/badge/-OpenRouter-FF6B6B?style=flat-square&logo=router&logoColor=white)
-![Ollama](https://img.shields.io/badge/-Ollama-000000?style=flat-square&logo=ollama&logoColor=white)
-![Open WebUI](https://img.shields.io/badge/-Open_WebUI-000000?style=flat-square&logo=openai&logoColor=white)
-![Local + cloud agents](https://img.shields.io/badge/-Local_%2B_cloud_agents-0F766E?style=flat-square&logoColor=white)
-
-</td>
-<td width="33%" valign="top">
+<td width="50%" valign="top">
 
 **✅ Testing & CI/CD:**
 
@@ -117,7 +120,7 @@ I build LLM agent systems end to end — multi-agent workflows, semantic search,
 ![Git](https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white)
 
 </td>
-<td width="33%" valign="top">
+<td width="50%" valign="top">
 
 **🖥️ Self-Hosting:**
 
@@ -130,12 +133,22 @@ I build LLM agent systems end to end — multi-agent workflows, semantic search,
 ![n8n](https://img.shields.io/badge/-n8n-EA5C4A?style=flat-square&logo=n8n&logoColor=white)
 ![Nextcloud](https://img.shields.io/badge/-Nextcloud-0082C9?style=flat-square&logo=nextcloud&logoColor=white)
 ![1Panel](https://img.shields.io/badge/-1Panel-0066CC?style=flat-square&logo=linux&logoColor=white)
-![Tailscale](https://img.shields.io/badge/-Tailscale-000000?style=flat-square&logo=tailscale&logoColor=white)
+![Tailscale](https://img.shields.io/badge/-Tailscale-374151?style=flat-square&logo=tailscale&logoColor=white)
 
 </td>
 </tr>
 <tr>
-<td width="33%" valign="top">
+<td width="50%" valign="top">
+
+**📱 Mobile & On-device:**
+
+![React Native](https://img.shields.io/badge/-React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Expo](https://img.shields.io/badge/-Expo-1C2024?style=flat-square&logo=expo&logoColor=white)
+![Android](https://img.shields.io/badge/-Android-3DDC84?style=flat-square&logo=android&logoColor=white)
+![llama.cpp](https://img.shields.io/badge/-llama.cpp-374151?style=flat-square&logoColor=white)
+
+</td>
+<td width="50%" valign="top">
 
 **🔌 Embedded & Devices:**
 
@@ -147,8 +160,6 @@ I build LLM agent systems end to end — multi-agent workflows, semantic search,
 ![Shell](https://img.shields.io/badge/-Shell-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
 
 </td>
-<td width="33%" valign="top"></td>
-<td width="33%" valign="top"></td>
 </tr>
 </table>
 
@@ -166,11 +177,7 @@ BeautifulSoup, ESLint, Prettier, npm, pnpm, Bun, Vite, Homebrew, Linux, UML, Agi
 
 ![Metrics](https://raw.githubusercontent.com/Lion504/Lion504/main/github-metrics.svg)
 
-  <!-- <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Lion504&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=1F6FEB&text_color=C9D1D9" />
-  <img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=Lion504&theme=tokyonight&hide_border=true&background=0D1117&ring=58A6FF&fire=FF6B6B&currStreakLabel=C9D1D9" /> -->
 </p>
-
-<!-- ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Lion504&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9) -->
 
 ---
 
@@ -194,7 +201,7 @@ BeautifulSoup, ESLint, Prettier, npm, pnpm, Bun, Vite, Homebrew, Linux, UML, Agi
 
 ### 🇫🇮 [Fi-Job-Maps](https://github.com/Lion504/Fi-Job-Maps)
 
-**Finland Job Market Visualizer** — 459 occupations as an explorable treemap, with AI-exposure analysis
+**Finland Job Market Visualizer** — a Finnish adaptation of [karpathy/jobs](https://github.com/karpathy/jobs): 459 occupations as an explorable treemap, with AI-exposure analysis
 
 - **Role:** Sole author — Full-Stack Developer & Data Engineer
 - **Tech Stack:** Python, StatFin PxWeb API, Occupational Barometer, GitHub Actions, GitHub Pages
@@ -210,10 +217,10 @@ BeautifulSoup, ESLint, Prettier, npm, pnpm, Bun, Vite, Homebrew, Linux, UML, Agi
 
 **Fruit ripeness from one photo, on the phone** — an Android app that reads the ripeness stage of a banana, apple or tomato and suggests recipes for that stage
 
-- **Role:** Lead contributor — 191 of 255 commits, team of four (Nov–Dec 2026)
+- **Role:** Lead contributor — 250 of 294 commits, team of four (Nov–Dec 2026)
 - **Tech Stack:** Expo / React Native, TypeScript, Python, FastAPI, LangChain, SQLite, Qwen3.5-0.8B, llama.cpp
-- **Status:** Version 1.1.1 released as a signed APK, MIT licensed — [latest release](https://github.com/Lion504/RipeWise/releases/latest)
-- **Highlights:** runs my fruit ripeness model on the phone with no network; 413 backend and 397 mobile tests behind a Jenkins check
+- **Status:** Version 1.1.1 released as a signed APK; code MIT, model CC BY-NC 4.0 — [latest release](https://github.com/Lion504/RipeWise/releases/latest)
+- **Highlights:** runs my fruit ripeness model on the phone with no network; 413 backend and 397 mobile tests, checked by a local Jenkins job
 
 </td>
 <td width="50%" valign="top">
@@ -222,16 +229,26 @@ BeautifulSoup, ESLint, Prettier, npm, pnpm, Bun, Vite, Homebrew, Linux, UML, Agi
 
 **Fruit ripeness grading with a 0.8B vision-language model** — four LoRA add-ons for Qwen3.5-0.8B that name the fruit and grade banana, apple and tomato ripeness offline with llama.cpp
 
-- **Role:** Sole author — personal project (Nov 2026), Apache-2.0
+- **Role:** Sole author — personal project (Nov–Dec 2026); code Apache-2.0, add-ons CC BY-NC 4.0
 - **Tech Stack:** Python, Qwen3.5-0.8B, LoRA, llama.cpp, Hugging Face
-- **Result:** banana 81.4% (4 stages), apple 94.7%, tomato 93.3%; more accurate than the 9 public fruit ripeness models I tested
-- **Links:** [model on Hugging Face](https://huggingface.co/timo6677/qwen3.5-0.8b-fruit-ripeness-lora) · [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24417897.svg)](https://doi.org/10.5281/zenodo.24417897)
+- **Result:** banana 81.4% (4 stages), apple 93.4%, tomato 93.8% on field photos; ahead of the 9 public fruit ripeness models I tested on my test photos, and level with one tomato model on its own test set (88.2% vs 88.6%)
+- **Links:** [model on Hugging Face](https://huggingface.co/timo6677/qwen3.5-0.8b-fruit-ripeness-lora) · [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24417896.svg)](https://doi.org/10.5281/zenodo.24417896)
 
 </td>
 </tr>
 </table>
 
-**More projects:** 🔎 [JobAio](https://github.com/Lion504/JobAio) — Finnish job-market scraper and aggregator, lead contributor & Scrum Master (258 of 381 commits) · 🚀 [CLboost](https://github.com/Lion504/CLboost) — AI cover-letter generator in six languages, Frontend & DevOps Lead (183 of 263 commits) · 💰 MoneyMoves — Unity 3D finance-education web game (Junction 2025, C#, Unity, Google Cloud, Firebase) · ✈️ [Airport Simulation](https://github.com/unaisansegundo/JavaSimulationProject) — Java discrete-event simulation, 157 of 271 commits · 🧛 [Drakula-v2](https://github.com/ktnlvr/drakula-v2) — multiplayer 3D board game on FastAPI and Three.js · 📽️ [Projector system rebuild](https://lion504.github.io/projector-rebuild.html) — Android 4.4 → 7.1 on the original kernel for a projector its maker left behind · 🖥️ [Self-hosted Linux lab](https://lion504.github.io/homelab.html). All projects are on [my portfolio](https://lion504.github.io/projects.html).
+**More projects:**
+
+- 🔎 [JobAio](https://github.com/Lion504/JobAio) — Finnish job-market scraper and aggregator, lead contributor & Scrum Master (258 of 381 commits)
+- 🚀 [CLboost](https://github.com/Lion504/CLboost) — AI cover-letter generator in six languages, Frontend & DevOps Lead (183 of 263 commits)
+- 💰 MoneyMoves — Unity 3D finance-education web game (Junction 2025, C#, Unity, Google Cloud, Firebase)
+- ✈️ [Airport Simulation](https://github.com/unaisansegundo/JavaSimulationProject) — Java discrete-event simulation, 157 of 271 commits
+- 🧛 [Drakula-v2](https://github.com/ktnlvr/drakula-v2) — multiplayer 3D board game on FastAPI and Three.js
+- 📽️ [Projector system rebuild](https://lion504.github.io/projector-rebuild.html) — Android 4.4 → 7.1 on the original kernel for a projector its maker left behind
+- 🖥️ [Self-hosted Linux lab](https://lion504.github.io/homelab.html) — Ubuntu, Docker, Coolify, Grafana and Tailscale
+
+All projects are on [my portfolio](https://lion504.github.io/projects.html).
 
 ---
 
@@ -242,17 +259,8 @@ BeautifulSoup, ESLint, Prettier, npm, pnpm, Bun, Vite, Homebrew, Linux, UML, Agi
 | Agent-driven development under tests and quality gates    | A junior or graduate AI engineering role, part-time from Jan 2027 |
 | Evaluating LLMs against baselines before fine-tuning      | Graduating from Metropolia in spring 2027, then full-time |
 | Digital twin CI and test automation                       | Building tools for the Finnish job market               |
-| Rebuilding device software with AI agents                 | Building software that makes everyday life easier       |
-| Retrieval, model routing and guardrails for LLM apps      | Improving my Finnish (CEFR A2 today)                    |
-
----
-
-## 📫 Connect With Me
-
-[![Portfolio](https://img.shields.io/badge/-Portfolio-0F766E?style=for-the-badge&logo=githubpages&logoColor=white)](https://lion504.github.io/)
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/lion504)
-[![GitHub](https://img.shields.io/badge/-GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Lion504)
-[![Email](https://img.shields.io/badge/-Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:lehtonen6677@gmail.com)
+| Retrieval, model routing and guardrails for LLM apps      | Building software that makes everyday life easier       |
+|                                                           | Improving my Finnish (CEFR A2 today)                    |
 
 ---
 
@@ -260,13 +268,11 @@ BeautifulSoup, ESLint, Prettier, npm, pnpm, Bun, Vite, Homebrew, Linux, UML, Agi
 
 - 🇬🇧 **English** — Fluent
 - 🇨🇳 **Mandarin Chinese** — Native
-- 🇫🇮 **Finnish** — Conversational (CEFR A2, 20 ECTS)
+- 🇫🇮 **Finnish** — Basic (CEFR A2, 20 ECTS), improving
 
 ---
 
 ### Thanks for visiting! 🚀
-
-_Building the future, one commit at a time_ 💻
 
 ![Profile Views](https://komarev.com/ghpvc/?username=Lion504&color=blue&style=flat-square&label=Profile+Views)
 
