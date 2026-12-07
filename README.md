@@ -206,14 +206,14 @@ BeautifulSoup, ESLint, Prettier, npm, pnpm, Bun, Vite, Homebrew, Linux, UML, Agi
 <tr>
 <td width="50%" valign="top">
 
-### 📽️ [Projector system rebuild](https://lion504.github.io/projector-rebuild.html)
+### 📱 [RipeWise](https://github.com/Lion504/RipeWise)
 
-**A new system for hardware its maker left behind** — Android 4.4 → 7.1 on the original kernel
+**Fruit ripeness from one photo, on the phone** — an Android app that reads the ripeness stage of a banana, apple or tomato and suggests recipes for that stage
 
-- **Role:** Sole author — personal project (Nov 2026), private repository
-- **Tech Stack:** Android (AOSP), Java, C, Python, ARM, local LLM + cloud agents
-- **Status:** Running on the device: 61 of 100 tracked requests confirmed
-- **Highlights:** smoother than the factory system, 5 GHz Wi-Fi switched on, automatic rollback — [engineering note](https://lion504.github.io/projector-rebuild.html)
+- **Role:** Lead contributor — 191 of 255 commits, team of four (Nov–Dec 2026)
+- **Tech Stack:** Expo / React Native, TypeScript, Python, FastAPI, LangChain, SQLite, Qwen3.5-0.8B, llama.cpp
+- **Status:** Version 1.1.1 released as a signed APK, MIT licensed — [latest release](https://github.com/Lion504/RipeWise/releases/latest)
+- **Highlights:** runs my fruit ripeness model on the phone with no network; 413 backend and 397 mobile tests behind a Jenkins check
 
 </td>
 <td width="50%" valign="top">
@@ -231,7 +231,7 @@ BeautifulSoup, ESLint, Prettier, npm, pnpm, Bun, Vite, Homebrew, Linux, UML, Agi
 </tr>
 </table>
 
-**More projects:** 🔎 [JobAio](https://github.com/Lion504/JobAio) — Finnish job-market scraper and aggregator, lead contributor & Scrum Master (258 of 381 commits) · 🚀 [CLboost](https://github.com/Lion504/CLboost) — AI cover-letter generator in six languages, Frontend & DevOps Lead (183 of 263 commits) · 💰 MoneyMoves — Unity 3D finance-education web game (Junction 2025, C#, Unity, Google Cloud, Firebase) · ✈️ [Airport Simulation](https://github.com/unaisansegundo/JavaSimulationProject) — Java discrete-event simulation, 157 of 271 commits · 🧛 [Drakula-v2](https://github.com/ktnlvr/drakula-v2) — multiplayer 3D board game on FastAPI and Three.js · 🖥️ [Self-hosted Linux lab](https://lion504.github.io/homelab.html). All projects are on [my portfolio](https://lion504.github.io/projects.html).
+**More projects:** 🔎 [JobAio](https://github.com/Lion504/JobAio) — Finnish job-market scraper and aggregator, lead contributor & Scrum Master (258 of 381 commits) · 🚀 [CLboost](https://github.com/Lion504/CLboost) — AI cover-letter generator in six languages, Frontend & DevOps Lead (183 of 263 commits) · 💰 MoneyMoves — Unity 3D finance-education web game (Junction 2025, C#, Unity, Google Cloud, Firebase) · ✈️ [Airport Simulation](https://github.com/unaisansegundo/JavaSimulationProject) — Java discrete-event simulation, 157 of 271 commits · 🧛 [Drakula-v2](https://github.com/ktnlvr/drakula-v2) — multiplayer 3D board game on FastAPI and Three.js · 📽️ [Projector system rebuild](https://lion504.github.io/projector-rebuild.html) — Android 4.4 → 7.1 on the original kernel for a projector its maker left behind · 🖥️ [Self-hosted Linux lab](https://lion504.github.io/homelab.html). All projects are on [my portfolio](https://lion504.github.io/projects.html).
 
 ---
 
